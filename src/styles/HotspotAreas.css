@@ -1,0 +1,92 @@
+/* Hotspot Areas Page Styles */
+.hotspot-container {
+    padding: 1.5rem;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+  }
+  
+  .page-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .table-container {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    overflow-x: auto;
+  }
+  
+  .hotspot-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table-header {
+    background-color: #1a73e8;
+    color: white;
+  }
+  
+  .table-header th {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-weight: 500;
+  }
+  
+  .table-row {
+    border-bottom: 1px solid #e1e5ee;
+    transition: background-color 0.2s;
+  }
+  
+  .table-row:hover {
+    background-color: #f8f9fa;
+  }
+  
+  .table-row:last-child {
+    border-bottom: none;
+  }
+  
+  .table-cell {
+    padding: 0.75rem 1rem;
+  }
+  
+  .risk-cell {
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+  }
+  
+  .risk-indicator {
+    height: 10px;
+    border-radius: 5px;
+    margin-right: 8px;
+  }
+  
+  /* Risk level colors */
+  .risk-high {
+    background-color: #ea4335;
+  }
+  
+  .risk-medium {
+    background-color: #fbbc04;
+  }
+  
+  .risk-low {
+    background-color: #34a853;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 640px) {
+    .table-container {
+      padding: 1rem;
+    }
+    
+    .table-header th, 
+    .table-cell, 
+    .risk-cell {
+      padding: 0.5rem;
+    }
+  }

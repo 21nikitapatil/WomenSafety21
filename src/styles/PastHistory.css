@@ -1,0 +1,125 @@
+/* Past History Page Styles */
+.history-container {
+    padding: 1.5rem;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+  }
+  
+  .page-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .chart-section {
+    margin-bottom: 2rem;
+  }
+  
+  .section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #333;
+  }
+  
+  .chart-container {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Ratio card styles */
+  .ratio-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+  }
+  
+  .ratio-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+  }
+  
+  .ratio-item:last-child {
+    margin-bottom: 0;
+  }
+  
+  .ratio-label {
+    min-width: 120px;
+    font-weight: 500;
+  }
+  
+  .ratio-bar-container {
+    flex: 1;
+    height: 12px;
+    background-color: #e1e5ee;
+    border-radius: 6px;
+    margin: 0 1rem;
+    overflow: hidden;
+  }
+  
+  .ratio-bar {
+    height: 100%;
+    border-radius: 6px;
+  }
+  
+  .ratio-percentage {
+    min-width: 60px;
+    text-align: right;
+    font-weight: 500;
+  }
+  
+  .risk-low {
+    background-color: #0088FE;
+  }
+  
+  .risk-medium {
+    background-color: #00C49F;
+  }
+  
+  .risk-high {
+    background-color: #FFBB28;
+  }
+  
+  .total-label {
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .ratio-card {
+      padding: 1rem;
+    }
+    
+    .ratio-label {
+      min-width: 100px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .chart-container {
+      padding: 0.5rem;
+    }
+    
+    .ratio-item {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+    }
+    
+    .ratio-bar-container {
+      width: 100%;
+      margin: 0.5rem 0;
+    }
+    
+    .ratio-percentage {
+      text-align: left;
+    }
+  }
